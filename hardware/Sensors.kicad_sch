@@ -2747,7 +2747,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fed47aa-c42b-4112-88b7-f8afc7490ec2")
-		(property "Reference" "U5"
+		(property "Reference" "LDO2"
 			(at 254 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,7 +2818,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/39d7fc55-42cd-4940-bca1-5be31335b81a"
-					(reference "U5")
+					(reference "LDO2")
 					(unit 1)
 				)
 			)
@@ -2914,7 +2914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "576a881e-1c4f-4a92-8e57-af08c0904a35")
-		(property "Reference" "U4"
+		(property "Reference" "GYRO1"
 			(at 147.32 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3014,7 +3014,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/39d7fc55-42cd-4940-bca1-5be31335b81a"
-					(reference "U4")
+					(reference "GYRO1")
 					(unit 1)
 				)
 			)
@@ -3825,7 +3825,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3570c45-0fa0-4d36-91bb-b75db183ac4c")
-		(property "Reference" "U6"
+		(property "Reference" "BARO1"
 			(at 135.89 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,7 +3907,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/39d7fc55-42cd-4940-bca1-5be31335b81a"
-					(reference "U6")
+					(reference "BARO1")
 					(unit 1)
 				)
 			)

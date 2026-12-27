@@ -3181,6 +3181,12 @@
 		(uuid "46adb68b-5bf0-48aa-9fb6-796f99977b9c")
 	)
 	(junction
+		(at 190.5 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "482326ca-5088-4ab7-aee7-bbe2cf187255")
+	)
+	(junction
 		(at 165.1 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3235,16 +3241,16 @@
 		(uuid "96e335d9-e13b-485b-88aa-85de0c0ee5f2")
 	)
 	(junction
+		(at 186.69 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d12b29d-9f24-48c3-9f4d-43c64f11547a")
+	)
+	(junction
 		(at 111.76 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac0085a0-ef81-4c73-96af-ec045a9200b1")
-	)
-	(junction
-		(at 190.5 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb8e8638-2cff-40ba-9df8-09e3d2526ef6")
 	)
 	(junction
 		(at 157.48 62.23)
@@ -3257,6 +3263,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd25d2f2-561f-4c07-a970-adca27d7f975")
+	)
+	(junction
+		(at 198.12 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8bae4dc-0245-4510-b093-e40ef3f6180e")
 	)
 	(junction
 		(at 115.57 57.15)
@@ -3516,6 +3528,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 62.23) (xy 198.12 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5f4343-fc53-4883-aa12-22fc4302e737")
+	)
+	(wire
+		(pts
 			(xy 111.76 57.15) (xy 115.57 57.15)
 		)
 		(stroke
@@ -3716,13 +3738,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 69.85) (xy 186.69 71.12)
+			(xy 198.12 62.23) (xy 190.5 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "da0d1148-b156-4f04-8251-b11a450aff6b")
+		(uuid "d5ca6441-5124-401f-b07e-5ec0190d590b")
 	)
 	(wire
 		(pts
@@ -3753,6 +3775,26 @@
 			(type default)
 		)
 		(uuid "e9ac963a-8add-4b60-b294-ff8969080af0")
+	)
+	(wire
+		(pts
+			(xy 184.15 69.85) (xy 186.69 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea809c2e-7563-40ba-9324-068d677416d0")
+	)
+	(wire
+		(pts
+			(xy 186.69 69.85) (xy 198.12 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ead59361-3236-4a1c-a0fd-37f911cd450c")
 	)
 	(wire
 		(pts
@@ -3943,7 +3985,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
+		(property "Value" "USBLC6-2SC6 (ESD protection)"
 			(at 104.5211 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4176,7 +4218,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 186.69 78.74 0)
+		(at 184.15 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4187,7 +4229,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c694333-9b8b-49f2-8a2f-762157df4c2b")
 		(property "Reference" "#PWR06"
-			(at 186.69 85.09 0)
+			(at 184.15 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4198,7 +4240,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 83.82 0)
+			(at 184.15 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4208,7 +4250,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 78.74 0)
+			(at 184.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4219,7 +4261,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 78.74 0)
+			(at 184.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4230,7 +4272,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 186.69 78.74 0)
+			(at 184.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4343,7 +4385,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "365a18bf-2abb-43d2-8e35-df17bf4fc272")
 		(property "Reference" "#FLG05"
 			(at 91.44 103.505 0)
@@ -4357,7 +4398,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 91.44 100.33 0)
+			(at 94.488 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5209,7 +5250,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 190.5 62.23 270)
+		(at 201.93 62.23 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5220,7 +5261,7 @@
 		(fields_autoplaced yes)
 		(uuid "74cc24f8-3506-46b0-81b6-fa1495770acb")
 		(property "Reference" "#PWR07"
-			(at 186.69 62.23 0)
+			(at 198.12 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5231,7 +5272,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 194.31 62.2299 90)
+			(at 205.74 62.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5242,7 +5283,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 62.23 0)
+			(at 201.93 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5253,7 +5294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 62.23 0)
+			(at 201.93 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5264,7 +5305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 190.5 62.23 0)
+			(at 201.93 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5606,6 +5647,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 198.12 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97823f33-31c6-4163-8e35-40527e718a2b")
+		(property "Reference" "C6"
+			(at 201.676 65.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "33uF"
+			(at 199.898 68.834 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 197.1548 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0ff992a0-bf86-4dd2-89da-05056dda462d")
+		)
+		(pin "1"
+			(uuid "d8b4c995-05f9-4979-866e-15f46bf6a445")
+		)
+		(instances
+			(project "flight-controller"
+				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/2d292f94-0a4d-4f0b-bcd4-c30a12be6234"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
 		(at 198.12 111.76 0)
 		(unit 1)
@@ -5617,7 +5739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98f4a3ef-26fc-41d8-b5ce-a2e4b28f9a6d")
-		(property "Reference" "U1"
+		(property "Reference" "LDO1"
 			(at 198.12 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5810,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/2d292f94-0a4d-4f0b-bcd4-c30a12be6234"
-					(reference "U1")
+					(reference "LDO1")
 					(unit 1)
 				)
 			)
@@ -6089,87 +6211,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 186.69 74.93 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "af4f2466-9053-4ff2-868a-7d77a510c60a")
-		(property "Reference" "C6"
-			(at 190.246 74.676 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "33uF"
-			(at 188.468 77.724 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.7248 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 186.69 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 186.69 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f0bf22a8-357b-43fd-9424-54d4cb7dcc65")
-		)
-		(pin "1"
-			(uuid "566b9532-7a41-4fe6-b3cc-a0d64b377741")
-		)
-		(instances
-			(project "flight-controller"
-				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/2d292f94-0a4d-4f0b-bcd4-c30a12be6234"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
 		(at 72.39 120.65 0)
 		(unit 1)
@@ -6181,7 +6222,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2f40eda-dca4-4a55-ad7e-f55a074aa6ef")
-		(property "Reference" "J1"
+		(property "Reference" "USB-C1"
 			(at 72.39 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6282,7 +6323,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/2d292f94-0a4d-4f0b-bcd4-c30a12be6234"
-					(reference "J1")
+					(reference "USB-C1")
 					(unit 1)
 				)
 			)

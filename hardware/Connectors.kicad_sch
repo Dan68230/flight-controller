@@ -3815,7 +3815,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c1df6ec-a439-4e77-b52d-b2156a0b3d7a")
-		(property "Reference" "U8"
+		(property "Reference" "FLASH1"
 			(at 250.19 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3897,7 +3897,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/533d9edb-c27b-4170-9a38-7174e0ef9ac6"
-					(reference "U8")
+					(reference "FLASH1")
 					(unit 1)
 				)
 			)
@@ -4548,7 +4548,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "402c6589-a176-41a6-9a26-b6eca5d941c7")
-		(property "Reference" "U7"
+		(property "Reference" "OSD1"
 			(at 137.16 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4724,7 +4724,7 @@
 		(instances
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/533d9edb-c27b-4170-9a38-7174e0ef9ac6"
-					(reference "U7")
+					(reference "OSD1")
 					(unit 1)
 				)
 			)
