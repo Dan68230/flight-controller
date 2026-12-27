@@ -1699,10 +1699,6 @@
 		(color 0 0 0 0)
 		(uuid "ffba9d6d-da9b-49a3-8722-135c0ed3b394")
 	)
-	(no_connect
-		(at 193.04 71.12)
-		(uuid "e5cec604-4a7a-41bf-8fca-74f349a5d7f6")
-	)
 	(wire
 		(pts
 			(xy 152.4 101.6) (xy 156.21 101.6)

@@ -3499,16 +3499,6 @@
 		)
 		(uuid "fce50232-eee7-40ff-862d-25d59fff4477")
 	)
-	(label "RX_TO_FC"
-		(at 130.81 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2a4b4279-40d1-4d1c-8cb6-3a20612bc718")
-	)
 	(label "CAM_VIDEO"
 		(at 177.8 63.5 0)
 		(effects
@@ -3538,16 +3528,6 @@
 			(justify left bottom)
 		)
 		(uuid "cd23d6a6-7a68-4ff5-8831-cba51ff71190")
-	)
-	(label "TX_TO_FC"
-		(at 130.81 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9a63813-0a71-458f-95cc-9220b63d8f89")
 	)
 	(label "VTX_VIDEO"
 		(at 208.28 44.45 0)
@@ -3602,6 +3582,17 @@
 			(justify left)
 		)
 		(uuid "35739313-8f9d-4ac9-a56f-f6d1e1eff800")
+	)
+	(hierarchical_label "RX_TO_FC"
+		(shape output)
+		(at 130.81 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6cc11ad1-811e-4473-9386-57362ad2a86e")
 	)
 	(hierarchical_label "OSD_CS"
 		(shape input)
@@ -3712,6 +3703,17 @@
 			(justify right)
 		)
 		(uuid "d8bd4bdc-fdf1-4abd-885a-bf1641c98475")
+	)
+	(hierarchical_label "TX_TO_FC"
+		(shape input)
+		(at 130.81 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db0c0d13-ea30-468c-8d9d-b26ca68939e6")
 	)
 	(hierarchical_label "FLASH_MOSI"
 		(shape input)
@@ -4914,7 +4916,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "BUZZER1"
 			(at 130.81 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5153,7 +5155,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03"
+		(property "Value" "FPVCAM1"
 			(at 172.72 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5314,7 +5316,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "GPS1"
 			(at 170.18 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,7 +5713,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "VTX1"
 			(at 203.2 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6422,7 +6424,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Crystal_GND24"
+		(property "Value" "27MHz"
 			(at 98.044 46.228 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7005,7 +7007,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "RADIORECIVER1"
 			(at 125.73 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
