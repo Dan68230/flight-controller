@@ -13,5 +13,6 @@ _autosave-*
 fp-info-cache
 \#auto_saved_files\#
 
-# Vendor-supplied CAD files, not redistributed (see README)
-hardware/libraries/vendor/
+# Downloaded CAD files, not redistributed (see libraries/README.md)
+libraries/symbols/
+libraries/footprints/

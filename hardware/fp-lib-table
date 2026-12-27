@@ -1,5 +1,5 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/libraries/vendor/LMR51635.pretty") (options "") (descr "TI LMR51635 footprint"))
-	(lib (name "IMUfootprint") (type "KiCad") (uri "${KIPRJMOD}/libraries/vendor/ICM-42688-P.pretty") (options "") (descr "TDK ICM-42688-P footprints"))
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/../libraries/footprints/LMR51635.pretty") (options "") (descr "TI LMR51635 footprint"))
+	(lib (name "IMUfootprint") (type "KiCad") (uri "${KIPRJMOD}/../libraries/footprints/ICM-42688-P.pretty") (options "") (descr "TDK ICM-42688-P footprints"))
 )

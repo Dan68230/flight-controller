@@ -1,5 +1,6 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "lmr51635") (type "KiCad") (uri "${KIPRJMOD}/libraries/vendor/LMR51635.kicad_sym") (options "") (descr "TI LMR51635 buck converter"))
-	(lib (name "ICM-42688-P") (type "KiCad") (uri "${KIPRJMOD}/libraries/vendor/ICM-42688-P.kicad_sym") (options "") (descr "TDK ICM-42688-P IMU"))
+	(lib (name "lmr51635") (type "KiCad") (uri "${KIPRJMOD}/../libraries/symbols/LMR51635.kicad_sym") (options "") (descr "TI LMR51635 buck converter"))
+	(lib (name "ICM-42688-P") (type "KiCad") (uri "${KIPRJMOD}/../libraries/symbols/ICM-42688-P.kicad_sym") (options "") (descr "TDK ICM-42688-P IMU"))
+	(lib (name "AT7456E") (type "KiCad") (uri "${KIPRJMOD}/../libraries/symbols/AT7456E.kicad_sym") (options "") (descr "AT7456E video overlay chip"))
 )

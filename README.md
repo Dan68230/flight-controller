@@ -28,6 +28,7 @@ There are also connectors for a 4-in-1 ESC, GPS, camera, video transmitter, rece
 
 ```
 hardware/   KiCad project: open flight-controller.kicad_pro
+libraries/  Symbols and footprints for parts KiCad doesn't include
 docs/       Schematic PDF and overview image
 ```
 
@@ -44,7 +45,4 @@ docs/       Schematic PDF and overview image
 
 You need KiCad 10 or later. The schematic opens without any extra libraries, because its symbols are stored in the schematic files.
 
-The LMR51635 and ICM-42688-P symbols and footprints came from the parts' CAD downloads and aren't included here. KiCad may warn that those libraries are missing. To use them, download the KiCad files for each part and save them in `hardware/libraries/vendor/` as:
-
-- `LMR51635.kicad_sym` and `LMR51635.pretty/`
-- `ICM-42688-P.kicad_sym` and `ICM-42688-P.pretty/`
+Three parts use symbols or footprints from outside KiCad. KiCad may warn that those libraries are missing. See [libraries/README.md](libraries/README.md) for what they are and where to put them.
