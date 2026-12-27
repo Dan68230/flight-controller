@@ -4,7 +4,22 @@
 	(generator_version "10.0")
 	(uuid "a01a09cc-c951-4619-93b4-8cd66e7657a4")
 	(paper "A4")
+	(title_block
+		(title "Top Level")
+		(date "2026-12-26")
+		(rev "1")
+	)
 	(lib_symbols)
+	(text "Flight Controller"
+		(exclude_from_sim no)
+		(at 228.6 173.736 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "1d7f8738-9e8d-4ce7-902f-b6e1fab08ee0")
+	)
 	(junction
 		(at 121.92 25.4)
 		(diameter 0)

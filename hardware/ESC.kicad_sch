@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "cb6fc918-ec26-4767-b38c-ca2cd3c6e986")
 	(paper "A4")
+	(title_block
+		(title "ESC")
+		(date "2026-12-26")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x08"
 			(pin_names
@@ -453,39 +458,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "1\n"
+	(text "Flight Controller"
 		(exclude_from_sim no)
-		(at 269.24 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "70413e7d-53f2-4310-a179-3f8327456396")
-	)
-	(text "ESC\n"
-		(exclude_from_sim no)
-		(at 190.5 189.992 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "7bcde282-0f71-47b7-be43-d92c58f859b0")
-	)
-	(text "12/23/26\n"
-		(exclude_from_sim no)
-		(at 212.09 193.548 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c05a8c93-440d-4b44-a15b-fcba7adef3d8")
-	)
-	(text "Flight Controller\n"
-		(exclude_from_sim no)
-		(at 228.346 172.974 0)
+		(at 228.6 173.736 0)
 		(effects
 			(font
 				(size 5.08 5.08)

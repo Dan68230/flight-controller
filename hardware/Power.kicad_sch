@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "df5e785a-d96c-4769-a22f-80de48752121")
 	(paper "A4")
+	(title_block
+		(title "Power")
+		(date "2026-12-26")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
 			(pin_names
@@ -3101,26 +3106,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Power\n"
-		(exclude_from_sim no)
-		(at 193.294 189.992 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "3be1dba9-665e-4109-a808-f89983ba5d80")
-	)
-	(text "1\n"
-		(exclude_from_sim no)
-		(at 270.764 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "532dbfde-8059-4f04-81d4-4efaada0bc4f")
-	)
 	(text ""
 		(exclude_from_sim no)
 		(at 77.978 197.104 0)
@@ -3132,25 +3117,15 @@
 		)
 		(uuid "7d3b086e-d39b-43b8-8d91-0716441dc8e9")
 	)
-	(text "Flight Controller \n"
+	(text "Flight Controller"
 		(exclude_from_sim no)
-		(at 231.394 173.736 0)
+		(at 228.6 173.736 0)
 		(effects
 			(font
 				(size 5.08 5.08)
 			)
 		)
 		(uuid "84e89ba1-94f1-477e-99e9-0cdf732e5894")
-	)
-	(text "12/23/26\n"
-		(exclude_from_sim no)
-		(at 211.836 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "b37d967c-f68f-4274-97a9-8f0b47916804")
 	)
 	(text "NOTE: Add a bulk low-ESR electrolytic cap across \nthe battery input, VBAT to GND, right at the battery pads. \nExpected about 470 to 1000 µF, rated 35 V or higher. \nUsually soldered onto the battery leads, not on the board."
 		(exclude_from_sim no)

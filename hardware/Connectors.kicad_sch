@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "a1dc367b-5cae-4415-965a-07de1231f842")
 	(paper "A4")
+	(title_block
+		(title "Connectors")
+		(date "2026-12-26")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "AT7456E:AT7456E"
 			(exclude_from_sim no)
@@ -2972,45 +2977,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Connections\n"
+	(text "Flight Controller"
 		(exclude_from_sim no)
-		(at 198.628 189.738 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "4dd1f208-ee3b-4c81-b0de-a26462f3cd99")
-	)
-	(text "Flight Controller\n"
-		(exclude_from_sim no)
-		(at 228.854 173.736 0)
+		(at 228.6 173.736 0)
 		(effects
 			(font
 				(size 5.08 5.08)
 			)
 		)
 		(uuid "5f09fb91-74f4-4ee5-9747-b45b0555b69d")
-	)
-	(text "12/23/26\n"
-		(exclude_from_sim no)
-		(at 211.328 193.548 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "81410457-4cf5-4687-8437-c9c5eb86e2c7")
-	)
-	(text "1\n"
-		(exclude_from_sim no)
-		(at 269.24 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f65ff57d-68c7-4c29-987f-2ca363fb5adc")
 	)
 	(junction
 		(at 139.7 132.08)

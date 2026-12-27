@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "fd2d2cd9-5d08-4231-b34f-c7a38bcb2d24")
 	(paper "A4")
+	(title_block
+		(title "Sensors")
+		(date "2026-12-26")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -1576,39 +1581,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "1\n"
+	(text "Flight Controller"
 		(exclude_from_sim no)
-		(at 269.494 193.548 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "30edd92e-1b39-4301-b144-32775b583f65")
-	)
-	(text "12/23/26\n"
-		(exclude_from_sim no)
-		(at 212.344 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "474ce00f-2a3e-452a-bb7c-a506c187e012")
-	)
-	(text "Sensors\n"
-		(exclude_from_sim no)
-		(at 193.548 189.738 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "88ba55ab-d74e-4456-ab32-4d5d0cac87cb")
-	)
-	(text "Flight Controller\n"
-		(exclude_from_sim no)
-		(at 228.854 173.736 0)
+		(at 228.6 173.736 0)
 		(effects
 			(font
 				(size 5.08 5.08)

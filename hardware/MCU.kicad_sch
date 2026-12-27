@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "488ce85d-bc02-4e45-9cd8-46377b8991e8")
 	(paper "A4")
+	(title_block
+		(title "MCU")
+		(date "2026-12-26")
+		(rev "1")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x05"
 			(pin_names
@@ -3295,7 +3300,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Flight Controller\n"
+	(text "Flight Controller"
 		(exclude_from_sim no)
 		(at 228.6 173.736 0)
 		(effects
@@ -3304,46 +3309,6 @@
 			)
 		)
 		(uuid "1b21aea6-238a-456c-9752-7bbc811c7a82")
-	)
-	(text "MCU\n"
-		(exclude_from_sim no)
-		(at 193.548 189.738 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "a0952ef5-2e48-4f0d-8adf-8251e54bdb95")
-	)
-	(text "1\n"
-		(exclude_from_sim no)
-		(at 269.748 193.548 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d0167a75-6630-46e8-b650-5fe0e15ea5ad")
-	)
-	(text ""
-		(exclude_from_sim no)
-		(at 186.944 172.974 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-			)
-		)
-		(uuid "d37982bc-0e78-4e4b-8727-f43c1302d502")
-	)
-	(text "12/23/26\n"
-		(exclude_from_sim no)
-		(at 212.344 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e79c853c-d47c-46d3-9a4f-8937df075b29")
 	)
 	(junction
 		(at 107.95 100.33)
