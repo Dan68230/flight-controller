@@ -7007,7 +7007,7 @@
 				)
 			)
 		)
-		(property "Value" "RADIORECIVER1"
+		(property "Value" "RADIORECEIVER1"
 			(at 125.73 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
