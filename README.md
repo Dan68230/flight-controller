@@ -22,7 +22,18 @@ The full schematic is in [docs/schematic.pdf](docs/schematic.pdf).
 | Gyro 3.3 V supply | TPS7A20 |
 | USB | USB-C with USBLC6-2SC6 ESD protection |
 
-There are also connectors for a 4-in-1 ESC, GPS, camera, video transmitter, receiver and buzzer.
+## Connectors
+
+| Ref | Connects to | Pins, in order |
+|---|---|---|
+| J2 | Receiver | 5 V, GND, RX to FC (PA10), TX from FC (PA9) |
+| J4 | 4-in-1 ESC | Battery, GND, current sense, telemetry, motors 1 to 4 |
+| J5 | Camera | 5 V, GND, video in |
+| J6 | Video transmitter | Battery, GND, video out, SmartAudio |
+| J7 | GPS | 5 V, GND, GPS to FC, FC to GPS |
+| J8 | Buzzer | 5 V, switched ground |
+| DEBUG1 | ST-Link (SWD) | NRST, SWDIO, SWCLK, 3.3 V, GND |
+| USB-C1 | USB-C | USB 2.0 data and 5 V power |
 
 ## Repository layout
 
@@ -36,7 +47,7 @@ docs/       Schematic PDF and overview image
 |---|---|
 | `flight-controller.kicad_sch` | Top level: how the sheets connect |
 | `Power.kicad_sch` | Battery input, 5 V and 3.3 V supplies, USB-C |
-| `MCU.kicad_sch` | STM32F405, crystal, boot and debug |
+| `MCU.kicad_sch` | STM32F405, 8 MHz crystal, boot button and SWD debug |
 | `Sensors.kicad_sch` | Gyro, barometer and gyro supply |
 | `Connectors.kicad_sch` | OSD, flash, buzzer and external connectors |
 | `ESC.kicad_sch` | ESC connector |

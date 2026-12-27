@@ -62,6 +62,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 73.66) (xy 213.36 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03d3e47d-faa7-490d-8149-a655b9440ee4")
+	)
+	(wire
+		(pts
 			(xy 165.1 88.9) (xy 213.36 88.9)
 		)
 		(stroke
@@ -359,6 +369,16 @@
 			(type default)
 		)
 		(uuid "87dc1b3c-1124-47b8-8db9-fa46f4768940")
+	)
+	(wire
+		(pts
+			(xy 165.1 76.2) (xy 213.36 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e57753a-67fa-43e5-bc92-47971041714b")
 	)
 	(wire
 		(pts
@@ -834,7 +854,7 @@
 	)
 	(sheet
 		(at 213.36 30.48)
-		(size 27.94 43.18)
+		(size 27.94 46.99)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -860,7 +880,7 @@
 			)
 		)
 		(property "Sheetfile" "Connectors.kicad_sch"
-			(at 213.36 74.2446 0)
+			(at 219.71 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1013,6 +1033,26 @@
 		(pin "+3V3" input
 			(at 213.36 38.1 180)
 			(uuid "8e6df100-edb1-43de-97e4-dca0c03c0cfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RX_TO_FC" output
+			(at 213.36 73.66 180)
+			(uuid "5a92b061-5588-4664-8234-e17713f7752c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TX_TO_FC" input
+			(at 213.36 76.2 180)
+			(uuid "0f3fd722-13dd-4109-939a-a10b451aaf23")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1354,6 +1394,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "RX_TO_FC" input
+			(at 165.1 73.66 0)
+			(uuid "70569e36-a9f2-4b16-bb45-01b979219815")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TX_TO_FC" output
+			(at 165.1 76.2 0)
+			(uuid "739f390b-29a9-4494-8073-7332d75ebb88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
