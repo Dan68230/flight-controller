@@ -6,7 +6,7 @@ A basic drone flight controller built around the STM32F405, designed in KiCad 10
 
 ![Top-level schematic](docs/schematic-overview.png)
 
-The full schematic is in [docs/schematic.pdf](docs/schematic.pdf).
+The full schematic is in [docs/schematic.pdf](docs/schematic.pdf). See also the [specs](docs/SPECS.md) and the [parts that plug into it](docs/ATTACHMENTS.md).
 
 ## Main parts
 
@@ -27,9 +27,9 @@ The full schematic is in [docs/schematic.pdf](docs/schematic.pdf).
 | Ref | Connects to | Pins, in order |
 |---|---|---|
 | J2 | Receiver | 5 V, GND, RX to FC (PA10), TX from FC (PA9) |
-| J4 | 4-in-1 ESC | Battery, GND, current sense, telemetry, motors 1 to 4 |
+| J4 | 4-in-1 ESC | Battery, telemetry, GND, current sense, motors 1 to 4 |
 | J5 | Camera | 5 V, GND, video in |
-| J6 | Video transmitter | Battery, GND, video out, SmartAudio |
+| J6 | Video transmitter | 5 V, GND, video out, SmartAudio |
 | J7 | GPS | 5 V, GND, GPS to FC, FC to GPS |
 | J8 | Buzzer | 5 V, switched ground |
 | DEBUG1 | ST-Link (SWD) | NRST, SWDIO, SWCLK, 3.3 V, GND |
@@ -40,7 +40,7 @@ The full schematic is in [docs/schematic.pdf](docs/schematic.pdf).
 ```
 hardware/   KiCad project: open flight-controller.kicad_pro
 libraries/  Symbols and footprints for parts KiCad doesn't include
-docs/       Schematic PDF and overview image
+docs/       Schematic PDF, overview image, specs and attachments
 ```
 
 | Sheet | Contents |

@@ -3054,6 +3054,12 @@
 		(uuid "8bf7968e-e7ea-4a92-8a4c-721acc5f5830")
 	)
 	(junction
+		(at 208.28 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8eb28784-e4f5-4468-a6ee-4f7b9e74a970")
+	)
+	(junction
 		(at 156.21 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3604,17 +3610,6 @@
 			(justify right)
 		)
 		(uuid "75d0904f-62fa-4f15-8adc-47cb56e68f1e")
-	)
-	(hierarchical_label "BAT_IN"
-		(shape input)
-		(at 208.28 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "86a24082-4f98-4161-8472-28e07b387ff9")
 	)
 	(hierarchical_label "FLASH_MISO"
 		(shape output)
@@ -5381,6 +5376,166 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 208.28 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "851e2c2a-40f3-4b27-b7de-8f949029a408")
+		(property "Reference" "#PWR077"
+			(at 204.47 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 212.09 49.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 208.28 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06e5aced-c769-428e-8046-9879b1296128")
+		)
+		(instances
+			(project "flight-controller"
+				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/533d9edb-c27b-4170-9a38-7174e0ef9ac6"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 208.28 53.34 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85ced453-e3dd-472e-a368-b4e51692231d")
+		(property "Reference" "C35"
+			(at 204.724 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 211.582 51.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.3148 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 208.28 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "43cd95a6-6431-4171-9435-395f4b6ef094")
+		)
+		(pin "1"
+			(uuid "feb9beef-1c57-46dc-94cd-e6ec53c84e05")
+		)
+		(instances
+			(project "flight-controller"
+				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/533d9edb-c27b-4170-9a38-7174e0ef9ac6"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 119.38 36.83 0)
 		(unit 1)
@@ -6742,6 +6897,84 @@
 			(project "flight-controller"
 				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/533d9edb-c27b-4170-9a38-7174e0ef9ac6"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfeb7530-c008-4312-acce-c235568ca5e7")
+		(property "Reference" "#PWR078"
+			(at 208.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ce09a03-c6dc-4f0b-8049-fbe1d33de7eb")
+		)
+		(instances
+			(project "flight-controller"
+				(path "/a01a09cc-c951-4619-93b4-8cd66e7657a4/533d9edb-c27b-4170-9a38-7174e0ef9ac6"
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
